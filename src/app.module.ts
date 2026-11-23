@@ -19,6 +19,8 @@ import { validateEnvironment } from './config/env.validation';
   imports: [
     ConfigModule.forRoot({
       isGlobal: true,
+      envFilePath:'.env',
+      ignoreEnvFile:process.env.NODE_ENV === 'production',
       validate: validateEnvironment,
     }),
     ThrottlerModule.forRoot([
