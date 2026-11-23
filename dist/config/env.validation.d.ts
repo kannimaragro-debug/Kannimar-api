@@ -1,0 +1,31 @@
+export interface EnvironmentVariables {
+    DATABASE_URL: string;
+    JWT_SECRET: string;
+    JWT_REFRESH_SECRET?: string;
+    PORT?: number;
+    JWT_EXPIRES_IN?: string;
+    REFRESH_TOKEN_EXPIRES_DAYS?: number;
+    CORS_ORIGIN?: string;
+    CORS_ALLOWED_ORIGINS?: string;
+    ADMIN_BOOTSTRAP_KEY?: string;
+    NODE_ENV?: string;
+    CLOUDINARY_CLOUD_NAME?: string;
+    CLOUDINARY_API_KEY?: string;
+    CLOUDINARY_API_SECRET?: string;
+    EMAIL_ENABLED?: string | boolean;
+    SMTP_HOST?: string;
+    SMTP_PORT?: number;
+    SMTP_SECURE?: boolean;
+    SMTP_USER?: string;
+    SMTP_PASSWORD?: string;
+    MAIL_FROM?: string;
+    ADMIN_NOTIFICATION_EMAIL?: string;
+    WHATSAPP_ENABLED?: string | boolean;
+    WHATSAPP_PROVIDER?: string;
+    WHATSAPP_ACCESS_TOKEN?: string;
+    WHATSAPP_PHONE_NUMBER_ID?: string;
+    WHATSAPP_ADMIN_TO?: string;
+    WHATSAPP_TEMPLATE_NAME?: string;
+    WHATSAPP_TEMPLATE_LANGUAGE?: string;
+}
+export declare function validateEnvironment(config: Record<string, unknown>): EnvironmentVariables;
