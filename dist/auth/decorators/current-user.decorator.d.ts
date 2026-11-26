@@ -1,2 +1,0 @@
-import { AuthenticatedUser } from '../interfaces/jwt-payload.interface';
-export declare const CurrentUser: (...dataOrPipes: (keyof AuthenticatedUser | import("@nestjs/common", { with: { "resolution-mode": "import" } }).ParameterDecoratorOptions | import("@nestjs/common", { with: { "resolution-mode": "import" } }).PipeTransform<any, any> | import("@nestjs/common", { with: { "resolution-mode": "import" } }).Type<import("@nestjs/common", { with: { "resolution-mode": "import" } }).PipeTransform<any, any>> | undefined)[]) => ParameterDecorator;
